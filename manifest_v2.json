@@ -35,49 +35,103 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.7.0",
-      "file_name": "downloads/熊大快跑2D1.7.0(红米56).rpk",
-      "versionCode": 8
+      "version": "1.8.0",
+      "file_name": "downloads/熊大快跑2D1.8.0(红米56).rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.8.0",
+          "content": "1.新增“丛林勇者”模式。\n2.修复存档丢失bug"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.7.0",
-      "file_name": "downloads/熊大快跑2D1.7.0(红米56).rpk",
-      "versionCode": 8
+      "version": "1.8.0",
+      "file_name": "downloads/熊大快跑2D1.8.0(红米56).rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.8.0",
+          "content": "1.新增“丛林勇者”模式。\n2.修复存档丢失bug"
+        }
+      ]
     },
     "xmb10": {
-      "version": "1.7.0",
-      "file_name": "downloads/熊大快跑2D1.7.0(米环10).rpk",
-      "versionCode": 8
+      "version": "1.8.0",
+      "file_name": "downloads/熊大快跑2D1.8.0(米环10).rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.8.0",
+          "content": "1.新增“丛林勇者”模式。\n2.修复存档丢失bug"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.7.0",
-      "file_name": "downloads/熊大快跑2D1.7.0(米环10).rpk",
-      "versionCode": 8
+      "version": "1.8.0",
+      "file_name": "downloads/熊大快跑2D1.8.0(米环10).rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.8.0",
+          "content": "1.新增“丛林勇者”模式。\n2.修复存档丢失bug"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.7.0",
-      "file_name": "downloads/熊大快跑2D1.7.0(米环9Pro).rpk",
-      "versionCode": 8
+      "version": "1.8.0",
+      "file_name": "downloads/熊大快跑2D1.8.0(米环9Pro).rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.8.0",
+          "content": "1.新增“丛林勇者”模式。\n2.修复存档丢失bug"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.7.0",
-      "file_name": "downloads/熊大快跑2D1.7.0(米环10).rpk",
-      "versionCode": 8
+      "version": "1.8.0",
+      "file_name": "downloads/熊大快跑2D1.8.0(米环10).rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.8.0",
+          "content": "1.新增“丛林勇者”模式。\n2.修复存档丢失bug"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.7.0",
-      "file_name": "downloads/熊大快跑2D1.7.0(米环10).rpk",
-      "versionCode": 8
+      "version": "1.8.0",
+      "file_name": "downloads/熊大快跑2D1.8.0(米环10).rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.8.0",
+          "content": "1.新增“丛林勇者”模式。\n2.修复存档丢失bug"
+        }
+      ]
     },
     "xmb9": {
-      "version": "1.7.0",
-      "file_name": "downloads/熊大快跑2D1.7.0(米环9).rpk",
-      "versionCode": 8
+      "version": "1.8.0",
+      "file_name": "downloads/熊大快跑2D1.8.0(米环9).rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.8.0",
+          "content": "1.新增“丛林勇者”模式。\n2.修复存档丢失bug"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.7.0",
-      "file_name": "downloads/熊大快跑2D1.7.0(米环9Pro).rpk",
-      "versionCode": 8
+      "version": "1.8.0",
+      "file_name": "downloads/熊大快跑2D1.8.0(米环9Pro).rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.8.0",
+          "content": "1.新增“丛林勇者”模式。\n2.修复存档丢失bug"
+        }
+      ]
     }
   },
   "ext": {}
